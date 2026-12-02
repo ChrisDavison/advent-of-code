@@ -50,14 +50,14 @@ def p1(filename):
     result = 0
     data = pparse(filename)
     col = chalk.red if "s" not in filename else chalk.green
-    print(col(f"part1 {{result}}")
+    print(col(f"part1 {{result}}"))
 
 
 def p2(filename):
     result = 0
     data = pparse(filename)
     col = chalk.red if "s" not in filename else chalk.green
-    print(col(f"part1 {{result}}")
+    print(col(f"part1 {{result}}"))
 
 
 print(pparse("input/{args.day:02d}s"))
